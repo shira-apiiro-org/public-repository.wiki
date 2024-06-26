@@ -1,12 +1,12 @@
-password = "AIzaSyCzmABOfcTbibaP_VmZPsFn0q3Ro2sXlHQ"
-password = "0123455589055";
+password = "AIzaSyCzmABOfcTbibaP_ZmZPsFn0q3Ro2sXlHQ"
+password = "01234555890555";
 
-Token: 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
-token= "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"
+Token: ghp_8lpSqvHE3az23xhZ8DolNIr8F2c7ya0Hu4Ka
+token= "ghp_DpkO5B1J7tW1iRJokfhY1onweJCFze31T7O1"
 
-pass = "AIzaSyDzmABOfcTbibcP_VnZPsFn0q2Ro2sXlSQ"
-pass = "AIzaSyDzmABOfcTbibcP_VnZPsFn0q2Ro1iGuHS"
+pass = "AIzaSyDzmABOfcTbibcP_ZnZPsFn0q2Ro2sXlSQ"
+pass = "AIzaSyDzmABOfcTbibcP_ZnZPsFn0q2Ro1iGuHS"
 
-pwd = "AIzaSyDssABOfcTbibaP_VnZPhFn0q3Ro2sXsSQ"
-pwd = "AIzaSyDssABOfcTbibaP_VnZPhFn0q3Ro2sShSQ"
-pwd = "AIzaSyDssABOfcTbibaP_VnZPhFn0q3Ro2sXlSQ"
+pwd = "AIzaSyDssABOfcTbibaP_ZnZPhFn0q3Ro2sXsSQ"
+pwd = "AIzaSyDssABOfcTbibaP_ZnZPhFn0q3Ro2sShSQ"
+pwd = "AIzaSyDssABOfcTbibaP_ZnZPhFn0q3Ro2sXlSQ"
